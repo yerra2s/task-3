@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 55px;
+    padding: 0 80px;
+    background: white;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.logo img {
+    width: 120px;
+    height: auto;
+}
+
+.menu-left,
+.menu-right {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu-left {
+    margin-left: 40px;
+    margin-right: auto;
+}
+
+.menu-left a,
+.menu-right a {
+    text-decoration: none;
+    color: #555;
+    font-size: 16px;
+}
+
+.menu-left a:hover,
+.menu-right a:hover {
+    color: black;
+}
+
+.menu-right img {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+}
+
+/* Globe icon only */
+.menu-right img.global-icon {
+    width: 40px;
+    height: 40px;
+}
+
+/* Sign-in image only */
+.menu-right li:last-child img {
+    width: 75px;
+    height: auto;
+
+}
+
+/* HERO SECTION */
+
+.content-box {
+    background-color: black;
+    height: 750px;
+    position: relative;
+}
+
+/* SERVER IMAGE */
+
+.imp {
+    position: absolute;
+    top: 120px;
+    right: 80px;
+}
+
+.imp img {
+    width: 550px;
+    height: 550px;
+    object-fit: cover;
+}
